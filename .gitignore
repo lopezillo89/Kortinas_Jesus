@@ -1,0 +1,6 @@
+# Solicitudes recibidas en local (datos de clientes)
+solicitudes.csv
+
+# Configuración local de Claude y Vercel
+.claude/settings.local.json
+.vercel
